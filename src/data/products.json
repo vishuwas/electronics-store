@@ -1,0 +1,474 @@
+[
+  {
+    "id": "1",
+    "slug": "apex-pro-laptop-16",
+    "name": "Apex Pro Laptop 16\"",
+    "brand": "Voltex",
+    "category": "laptops",
+    "price": 1899,
+    "originalPrice": 2199,
+    "rating": 4.8,
+    "reviewCount": 342,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80"
+    ],
+    "description": "The Apex Pro 16\" redefines mobile performance. Powered by the latest 13th-gen Intel Core i9 processor and NVIDIA RTX 4080 graphics, it tackles creative workloads, gaming, and everything in between without compromise. The OLED display with 120Hz refresh rate delivers cinematic visuals, while the 99Wh battery keeps you unplugged for up to 12 hours.",
+    "shortDescription": "Intel i9 · RTX 4080 · 32GB RAM · 16\" OLED 120Hz",
+    "specs": [
+      { "label": "Processor", "value": "Intel Core i9-13900H" },
+      { "label": "GPU", "value": "NVIDIA RTX 4080 16GB" },
+      { "label": "RAM", "value": "32GB DDR5 5600MHz" },
+      { "label": "Storage", "value": "2TB NVMe PCIe 4.0" },
+      { "label": "Display", "value": "16\" OLED 2560×1600 120Hz" },
+      { "label": "Battery", "value": "99Wh, up to 12 hrs" },
+      { "label": "Weight", "value": "1.99 kg" },
+      { "label": "OS", "value": "Windows 11 Pro" }
+    ],
+    "badge": "sale",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "slug": "nova-x15-smartphone",
+    "name": "Nova X15 Smartphone",
+    "brand": "Lumex",
+    "category": "phones",
+    "price": 999,
+    "rating": 4.7,
+    "reviewCount": 891,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+      "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800&q=80"
+    ],
+    "description": "The Nova X15 pushes mobile photography and performance to new heights. Its triple-lens camera system — anchored by a 200MP main sensor — captures stunning detail in any light. Driven by the Snapdragon 8 Gen 3 and a 5100mAh silicon-carbon battery, it offers all-day performance with 80W fast charging built-in.",
+    "shortDescription": "200MP Camera · Snapdragon 8 Gen 3 · 5100mAh · 6.7\" AMOLED",
+    "specs": [
+      { "label": "Chipset", "value": "Snapdragon 8 Gen 3" },
+      { "label": "Display", "value": "6.7\" AMOLED 1440p 144Hz" },
+      { "label": "Main Camera", "value": "200MP f/1.7 OIS" },
+      { "label": "RAM", "value": "12GB LPDDR5X" },
+      { "label": "Storage", "value": "256GB UFS 4.0" },
+      { "label": "Battery", "value": "5100mAh, 80W wired" },
+      { "label": "Connectivity", "value": "5G, Wi-Fi 7, Bluetooth 5.4" },
+      { "label": "OS", "value": "Android 14" }
+    ],
+    "badge": "popular",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "3",
+    "slug": "arc-studio-headphones",
+    "name": "Arc Studio Headphones",
+    "brand": "Sonara",
+    "category": "audio",
+    "price": 349,
+    "originalPrice": 429,
+    "rating": 4.9,
+    "reviewCount": 1204,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80"
+    ],
+    "description": "Studio-grade sound meets everyday wearability. The Arc Studio headphones feature Sonara's proprietary 40mm liquid-crystal polymer drivers delivering 20Hz–40kHz frequency response. Adaptive Active Noise Cancellation responds to your environment in real time, while a 36-hour battery and plush memory foam earcups make them your all-day companion.",
+    "shortDescription": "ANC · 36hr Battery · 40mm LCP Drivers · Multipoint",
+    "specs": [
+      { "label": "Drivers", "value": "40mm Liquid Crystal Polymer" },
+      { "label": "Frequency", "value": "20Hz – 40kHz" },
+      { "label": "ANC", "value": "Adaptive, -42dB" },
+      { "label": "Battery", "value": "36 hrs (ANC on)" },
+      { "label": "Charge", "value": "USB-C, 10min = 5hrs" },
+      { "label": "Connectivity", "value": "Bluetooth 5.3, Multipoint ×2" },
+      { "label": "Mic", "value": "6-mic array, AI beamforming" },
+      { "label": "Weight", "value": "252g" }
+    ],
+    "badge": "sale",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "4",
+    "slug": "iris-mirrorless-camera",
+    "name": "Iris Z9 Mirrorless Camera",
+    "brand": "Optica",
+    "category": "cameras",
+    "price": 2499,
+    "rating": 4.8,
+    "reviewCount": 215,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80"
+    ],
+    "description": "The Iris Z9 is a full-frame mirrorless powerhouse built for professionals who refuse to compromise. Its 61MP BSI-CMOS sensor, in-body 5-axis stabilization, and 8K video capabilities put cinematic and photographic excellence within reach. Weathersealed magnesium alloy construction means it goes wherever your vision takes you.",
+    "shortDescription": "61MP Full-Frame · 8K Video · IBIS · Weather Sealed",
+    "specs": [
+      { "label": "Sensor", "value": "61MP Full-Frame BSI-CMOS" },
+      { "label": "Video", "value": "8K 30fps, 4K 120fps" },
+      { "label": "Stabilization", "value": "5-axis IBIS, 7.5 stops" },
+      { "label": "Autofocus", "value": "Real-Time AI Eye/Animal AF" },
+      { "label": "ISO", "value": "100–51200 (Exp. 204800)" },
+      { "label": "Burst", "value": "30fps RAW" },
+      { "label": "Mount", "value": "Optica E-Mount" },
+      { "label": "Body", "value": "Magnesium alloy, IP54" }
+    ],
+    "badge": "new",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "5",
+    "slug": "vector-ultrabook-14",
+    "name": "Vector Ultrabook 14",
+    "brand": "Voltex",
+    "category": "laptops",
+    "price": 1249,
+    "rating": 4.6,
+    "reviewCount": 178,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=800&q=80"
+    ],
+    "description": "Weighing just 1.1kg, the Vector Ultrabook 14 is the ultimate travel companion. Apple M3 silicon delivers exceptional CPU and GPU performance while sipping power, enabling up to 18 hours of real-world battery life. The 14\" Liquid Retina display with ProMotion technology renders colors with stunning accuracy.",
+    "shortDescription": "M3 Chip · 18hr Battery · 1.1kg · Liquid Retina 120Hz",
+    "specs": [
+      { "label": "Chip", "value": "Apple M3 (8-core CPU, 10-core GPU)" },
+      { "label": "RAM", "value": "16GB Unified Memory" },
+      { "label": "Storage", "value": "512GB SSD" },
+      { "label": "Display", "value": "14.2\" Liquid Retina 2560×1664 120Hz" },
+      { "label": "Battery", "value": "70Wh, up to 18 hrs" },
+      { "label": "Ports", "value": "2× Thunderbolt 4, MagSafe, HDMI, SD" },
+      { "label": "Weight", "value": "1.1 kg" },
+      { "label": "OS", "value": "macOS Sonoma" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "6",
+    "slug": "pulse-tws-earbuds",
+    "name": "Pulse TWS Pro Earbuds",
+    "brand": "Sonara",
+    "category": "audio",
+    "price": 189,
+    "originalPrice": 219,
+    "rating": 4.5,
+    "reviewCount": 632,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80"
+    ],
+    "description": "Tiny drivers, massive sound. The Pulse TWS Pro earbuds pack 11mm dynamic drivers with planar-assist technology into a barely-there form factor. Adaptive ANC reduces ambient noise by up to 38dB, while Transparency mode lets the world back in with a tap. IPX5 water resistance handles any workout.",
+    "shortDescription": "11mm Drivers · ANC 38dB · IPX5 · 32hr Total Battery",
+    "specs": [
+      { "label": "Drivers", "value": "11mm Dynamic + Planar Assist" },
+      { "label": "ANC", "value": "Adaptive, up to -38dB" },
+      { "label": "Battery", "value": "8hr buds + 24hr case = 32hr total" },
+      { "label": "Charge", "value": "USB-C & Qi wireless" },
+      { "label": "Water", "value": "IPX5" },
+      { "label": "Codecs", "value": "aptX Lossless, AAC, SBC" },
+      { "label": "Latency", "value": "<50ms low-latency mode" },
+      { "label": "Weight", "value": "4.9g per bud" }
+    ],
+    "badge": "sale",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "7",
+    "slug": "phantom-gaming-mouse",
+    "name": "Phantom Pro Gaming Mouse",
+    "brand": "Hextron",
+    "category": "accessories",
+    "price": 89,
+    "rating": 4.7,
+    "reviewCount": 987,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&q=80"
+    ],
+    "description": "Built for the serious competitive gamer, the Phantom Pro features a 36,000 DPI optical sensor with zero hardware smoothing. The ultra-lightweight 58g shell uses honeycomb construction, while Kailh 90M click switches provide tactile, reliable actuation. 60-hour battery life on a single charge via USB-C.",
+    "shortDescription": "36,000 DPI · 58g · 60hr Battery · Kailh 90M Switches",
+    "specs": [
+      { "label": "Sensor", "value": "Hextron Orion 3 / 36,000 DPI" },
+      { "label": "Weight", "value": "58g (without cable)" },
+      { "label": "Switches", "value": "Kailh 90M optical" },
+      { "label": "Battery", "value": "60 hrs at 1000Hz polling" },
+      { "label": "Polling Rate", "value": "Up to 4000Hz" },
+      { "label": "Connectivity", "value": "2.4GHz + USB-C wired" },
+      { "label": "Buttons", "value": "6 programmable" },
+      { "label": "Onboard Memory", "value": "5 profiles" }
+    ],
+    "badge": "popular",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "8",
+    "slug": "prism-4k-monitor-27",
+    "name": "Prism 27\" 4K Creator Monitor",
+    "brand": "Viewcraft",
+    "category": "displays",
+    "price": 749,
+    "rating": 4.8,
+    "reviewCount": 304,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80"
+    ],
+    "description": "The Prism 27\" is a color-accurate 4K display calibrated to Delta-E < 1, covering 99% DCI-P3 and 100% sRGB. An IPS Black panel delivers 2,000:1 contrast ratio for deep blacks without sacrificing the wide viewing angles that creators depend on. Built-in USB-C hub (90W PD) keeps your desk cable-free.",
+    "shortDescription": "4K IPS Black · 99% DCI-P3 · Delta-E<1 · USB-C 90W Hub",
+    "specs": [
+      { "label": "Panel", "value": "27\" IPS Black 3840×2160" },
+      { "label": "Refresh Rate", "value": "60Hz (144Hz DisplayPort)" },
+      { "label": "Color Gamut", "value": "99% DCI-P3, 100% sRGB" },
+      { "label": "Contrast", "value": "2,000:1 native" },
+      { "label": "Brightness", "value": "450 nits (600 nits HDR peak)" },
+      { "label": "Calibration", "value": "Factory, Delta-E < 1" },
+      { "label": "Connectivity", "value": "2× HDMI 2.1, DP 1.4, USB-C 90W" },
+      { "label": "Stand", "value": "Height/tilt/swivel/pivot" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "9",
+    "slug": "flux-compact-camera",
+    "name": "Flux Compact Camera",
+    "brand": "Optica",
+    "category": "cameras",
+    "price": 699,
+    "originalPrice": 799,
+    "rating": 4.4,
+    "reviewCount": 156,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80"
+    ],
+    "description": "A 1-inch sensor in a shirt-pocket body — the Flux Compact democratizes professional image quality. Its 24-200mm equivalent zoom lens is optically stabilized across its full range, and the tilting touchscreen makes creative framing intuitive. Shoots 4K 30fps video with 10-bit log profile for color graders.",
+    "shortDescription": "1-inch Sensor · 24-200mm Zoom · 4K 10-bit · Pocket Size",
+    "specs": [
+      { "label": "Sensor", "value": "1\" 20MP CMOS" },
+      { "label": "Lens", "value": "24-200mm f/2.8-4.5 OIS" },
+      { "label": "Video", "value": "4K 30fps 10-bit, 1080p 120fps" },
+      { "label": "ISO", "value": "125–12800" },
+      { "label": "AF", "value": "Phase-detect, subject tracking" },
+      { "label": "Display", "value": "3\" tilting touchscreen" },
+      { "label": "Connectivity", "value": "Wi-Fi 6, Bluetooth 5.0" },
+      { "label": "Weight", "value": "304g" }
+    ],
+    "badge": "sale",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "10",
+    "slug": "storm-mechanical-keyboard",
+    "name": "Storm TKL Mechanical Keyboard",
+    "brand": "Hextron",
+    "category": "accessories",
+    "price": 149,
+    "rating": 4.6,
+    "reviewCount": 741,
+    "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&q=80"
+    ],
+    "description": "The Storm TKL packs a gasket-mounted, hot-swap PCB into a tenkeyless aluminum case that rings like a bell. Pre-lubed POM switch stabilizers and per-key RGB lighting (16.8M colors) make it a visual and tactile masterpiece. Compatible with all MX-style switches — swap in seconds without soldering.",
+    "shortDescription": "Gasket Mount · Hot-swap · Aluminum · Per-key RGB",
+    "specs": [
+      { "label": "Layout", "value": "TKL (87-key)" },
+      { "label": "Case", "value": "CNC aluminum, gasket-mounted" },
+      { "label": "PCB", "value": "Hot-swap (south-facing MX)" },
+      { "label": "Switches", "value": "Hextron Amber Linear (pre-lubed)" },
+      { "label": "Stabilizers", "value": "POM screw-in, pre-lubed" },
+      { "label": "RGB", "value": "Per-key, 16.8M colors" },
+      { "label": "Connectivity", "value": "USB-C detachable, 3-mode wireless" },
+      { "label": "Weight", "value": "1.12 kg" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "11",
+    "slug": "nova-fold-5-phone",
+    "name": "Nova Fold 5",
+    "brand": "Lumex",
+    "category": "phones",
+    "price": 1799,
+    "rating": 4.5,
+    "reviewCount": 203,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&q=80"
+    ],
+    "description": "The Nova Fold 5 is a bold vision of the future of smartphones. Its 7.6\" foldable AMOLED inner display opens to a true tablet experience, while the refined crease-free hinge folds perfectly flat. Powered by Snapdragon 8 Gen 3 with 12GB RAM, multitasking across three apps simultaneously feels effortless.",
+    "shortDescription": "7.6\" Foldable AMOLED · Snapdragon 8 Gen 3 · 12GB RAM",
+    "specs": [
+      { "label": "Inner Display", "value": "7.6\" Foldable AMOLED 120Hz" },
+      { "label": "Outer Display", "value": "6.2\" AMOLED 120Hz" },
+      { "label": "Chipset", "value": "Snapdragon 8 Gen 3" },
+      { "label": "RAM", "value": "12GB LPDDR5X" },
+      { "label": "Storage", "value": "512GB UFS 4.0" },
+      { "label": "Camera", "value": "50MP main + 12MP ultra + 10MP tele" },
+      { "label": "Battery", "value": "4400mAh, 25W wired" },
+      { "label": "OS", "value": "Android 14, Flex Mode UI" }
+    ],
+    "badge": "new",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "12",
+    "slug": "edge-usb-hub-7-port",
+    "name": "Edge 7-in-1 USB-C Hub",
+    "brand": "Voltex",
+    "category": "accessories",
+    "price": 59,
+    "rating": 4.3,
+    "reviewCount": 1056,
+    "image": "https://images.unsplash.com/photo-1625895197185-efcec01cffe0?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1625895197185-efcec01cffe0?w=800&q=80"
+    ],
+    "description": "One cable, seven ports. The Edge hub expands a single USB-C port into a complete workstation: 4K HDMI, 100W PD passthrough, USB-A 3.0 ×2, USB-C data, SD and microSD readers. Slim aluminum chassis dissipates heat efficiently and looks right at home next to any laptop.",
+    "shortDescription": "4K HDMI · 100W PD · SD Reader · 7 Ports · Aluminum",
+    "specs": [
+      { "label": "Ports", "value": "HDMI 4K60 + USB-A ×2 + USB-C + SD + microSD" },
+      { "label": "Power Delivery", "value": "100W passthrough" },
+      { "label": "USB-A Speed", "value": "USB 3.0 (5Gbps)" },
+      { "label": "HDMI", "value": "4K @ 60Hz" },
+      { "label": "Connection", "value": "USB-C 3.1 Gen 1" },
+      { "label": "Cable Length", "value": "20cm braided" },
+      { "label": "Case", "value": "CNC aluminum" },
+      { "label": "Weight", "value": "62g" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "13",
+    "slug": "sonara-soundbar-arc",
+    "name": "Sonara Arc 5.1 Soundbar",
+    "brand": "Sonara",
+    "category": "audio",
+    "price": 599,
+    "rating": 4.7,
+    "reviewCount": 287,
+    "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800&q=80"
+    ],
+    "description": "The Arc 5.1 soundbar delivers cinematic Dolby Atmos and DTS:X audio from a sleek 120cm chassis. Eleven custom drivers — including up-firing Atmos speakers — create a true 3D soundstage that wraps around you. The wireless subwoofer and satellite speakers can be placed freely for optimal room acoustics.",
+    "shortDescription": "Dolby Atmos · 11 Drivers · Wireless Sub · 600W Total",
+    "specs": [
+      { "label": "Audio Formats", "value": "Dolby Atmos, DTS:X, PCM 7.1" },
+      { "label": "Drivers", "value": "11 custom drivers incl. up-firing" },
+      { "label": "Total Output", "value": "600W RMS" },
+      { "label": "Subwoofer", "value": "8\" wireless, 200W" },
+      { "label": "Connectivity", "value": "HDMI eARC, Optical, Bluetooth 5.3" },
+      { "label": "Streaming", "value": "Spotify Connect, AirPlay 2" },
+      { "label": "Voice", "value": "Alexa + Google Assistant built-in" },
+      { "label": "Dimensions", "value": "120 × 8 × 10cm" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "14",
+    "slug": "viewcraft-ultrawide-34",
+    "name": "Viewcraft UW 34\" Ultrawide",
+    "brand": "Viewcraft",
+    "category": "displays",
+    "price": 899,
+    "rating": 4.6,
+    "reviewCount": 198,
+    "image": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=800&q=80"
+    ],
+    "description": "The UW34 delivers 3440×1440 at 165Hz on a curved VA panel — a setup built equally for immersive gaming and productive multitasking. Its 1000R curve wraps the display gently into your peripheral vision. HDR600 certification ensures specular highlights pop without crushing shadow detail.",
+    "shortDescription": "34\" 1000R Curve · 3440×1440 · 165Hz · HDR600 · VA",
+    "specs": [
+      { "label": "Panel", "value": "34\" Curved VA 3440×1440" },
+      { "label": "Curvature", "value": "1000R" },
+      { "label": "Refresh Rate", "value": "165Hz (OC 180Hz)" },
+      { "label": "Response", "value": "1ms MPRT" },
+      { "label": "HDR", "value": "HDR600" },
+      { "label": "Sync", "value": "FreeSync Premium Pro, G-Sync Compat." },
+      { "label": "Connectivity", "value": "2× HDMI 2.0, DP 1.4, 2× USB-A 3.0" },
+      { "label": "KVM", "value": "Built-in 2-device KVM switch" }
+    ],
+    "badge": null,
+    "inStock": false,
+    "featured": false
+  },
+  {
+    "id": "15",
+    "slug": "hextron-desk-mat-xl",
+    "name": "Hextron XL Desk Mat",
+    "brand": "Hextron",
+    "category": "accessories",
+    "price": 39,
+    "rating": 4.4,
+    "reviewCount": 2103,
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=800&q=80"
+    ],
+    "description": "Cover your entire desk in premium comfort. The Hextron XL Desk Mat (900×400mm) uses a micro-textured surface optimized for both optical and laser mouse sensors, with consistent glide across the entire mat. A 4mm base of natural rubber grips any surface and resists curling even at the corners.",
+    "shortDescription": "900×400mm · Micro-texture · Natural Rubber Base · Stitched",
+    "specs": [
+      { "label": "Size", "value": "900 × 400 × 4mm" },
+      { "label": "Surface", "value": "Micro-textured polyester weave" },
+      { "label": "Base", "value": "Natural rubber, non-slip" },
+      { "label": "Edges", "value": "Machine-stitched, anti-fray" },
+      { "label": "Sensor Compat.", "value": "Optical & laser" },
+      { "label": "Care", "value": "Hand washable" },
+      { "label": "Colors", "value": "Stealth Black, Ash Grey, Ember" },
+      { "label": "Weight", "value": "420g" }
+    ],
+    "badge": null,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "16",
+    "slug": "lumex-nova-buds-lite",
+    "name": "Lumex Nova Buds Lite",
+    "brand": "Lumex",
+    "category": "audio",
+    "price": 79,
+    "rating": 4.2,
+    "reviewCount": 445,
+    "image": "https://images.unsplash.com/photo-1606220838315-056192d5e927?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1606220838315-056192d5e927?w=800&q=80"
+    ],
+    "description": "Great sound doesn't have to cost a fortune. The Nova Buds Lite deliver impressive audio performance with 8mm graphene drivers and basic hybrid ANC at an accessible price. IP54 dust and splash resistance, plus a compact 30hr-total battery, make them a dependable everyday earbud.",
+    "shortDescription": "8mm Graphene · Hybrid ANC · IP54 · 30hr Total Battery",
+    "specs": [
+      { "label": "Drivers", "value": "8mm Graphene Dynamic" },
+      { "label": "ANC", "value": "Hybrid ANC, -25dB" },
+      { "label": "Battery", "value": "6hr buds + 24hr case = 30hr total" },
+      { "label": "Charge", "value": "USB-C, 10min = 1hr" },
+      { "label": "Water", "value": "IP54" },
+      { "label": "Codecs", "value": "AAC, SBC" },
+      { "label": "Touch Controls", "value": "Customizable via app" },
+      { "label": "Weight", "value": "5.5g per bud" }
+    ],
+    "badge": "limited",
+    "inStock": true,
+    "featured": false
+  }
+]
